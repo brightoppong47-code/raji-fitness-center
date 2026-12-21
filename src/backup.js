@@ -1,7 +1,7 @@
 const backupColumns = { members: ['id', 'name', 'phone', 'emergency', 'notes', 'photo', 'created', 'expires'], payments: ['id', 'member', 'name', 'kind', 'amount', 'method', 'created', 'by', 'period_end'], attendance: ['id', 'member', 'name', 'type', 'entered', 'exited', 'by'], settings: ['id', 'registration', 'monthly', 'walkin'], staff: ['email', 'role', 'name'], audit: ['id', 'created', 'by', 'action'] };
 export function validateBackup(file) {
     if (!file || file.format !== 'raji-fitness-backup' || file.version !== 1 || !file.data || !Number.isFinite(Date.parse(file.createdAt)))
-        throw Error('Choose a valid RAJI backup file (version 1).');
+        throw Error('Choose a valid BRYT backup file (version 1).');
     if (JSON.stringify(file).length > 20 * 1024 * 1024)
         throw Error('Backup exceeds the 20 MB restore limit.');
     const output = {};
