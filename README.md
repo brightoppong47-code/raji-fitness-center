@@ -55,7 +55,7 @@ JSON restores are limited to 20 MB. Client photos are limited to 250 KB. After o
 
 ## Validation
 
-The actual Firebase adapter was exercised against the Firestore emulator with the supplied security rules. Tests cover owner setup, secretary workflows, unauthorized access, direct fee/role/payment tampering, backup validation, restore and recovery. The test harness is in `tests/firestore.mjs`. It requires Firebase SDK 12.0.0, rules-unit-testing 5.0.0 and a compatible Firebase CLI/Java installation; `BRYT_TEST_DEPS` can point to an external test package.json. `emulator.test.json` uses only the demo project, never production.
+The actual Firebase adapter was exercised against the Firestore emulator with the supplied security rules. Tests cover owner setup, secretary workflows, unauthorized access, direct fee/role/payment tampering, backup validation, restore and recovery. The test harness is in `tests/firestore.mjs`. It requires Firebase SDK 12.0.0, rules-unit-testing 5.0.0 and a compatible Firebase CLI/Java installation; `RAJI_TEST_DEPS` can point to an external test package.json. `emulator.test.json` uses only the demo project, never production.
 
 ## Offline update setup
 
